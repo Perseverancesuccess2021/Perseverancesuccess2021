@@ -84,7 +84,7 @@ Funds Protected: 237,143 USD
 
 [Rank 1 of 8 Security Researchers on the Leaderboard in Immunefi Butter Audit Competition](https://immunefi.com/audit-competition/audit-comp-lombard/leaderboard/#top)
 
-### Reward: 127,900  USD
+### Reward: 27,900  USD
 ### Findings: 
 
 - [#39495 [SC-Low] FlatCFM cannot be resolved in case answer of questionId are in greater or equal to 2^OUTCOME_COUNT and answer % 2^OUTCOME_COUNT is 0](https://reports.immunefi.com/butter/39495-sc-low-flatcfm-cannot-be-resolved-in-case-answer-of-questionid-are-in-greater-or-equal-to-2-ou)
