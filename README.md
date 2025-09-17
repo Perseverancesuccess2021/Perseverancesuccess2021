@@ -2,7 +2,7 @@
 
 I am a Web3 Security Researcher with over 10 years of experience in various software programming positions and technologies. I am hunting bugs in smart contracts and blockchain technologies on [Immunefi](https://immunefi.com/) and participating in Smart Contracts and Blockchain Audit Competitions since 2022.
 
-At Immunefi, I am an [All Star Senior Auditor] (https://immunefi.com/allstars/) and Rank in Top 50 on All time Leaderboard. 
+At Immunefi, I am an [All Star Senior Auditor](https://immunefi.com/allstars/) and Rank in Top 50 on All time Leaderboard. 
 
 [My Profile Ranking on Immunefi](https://immunefi.com/profile/perseverance/?scope=year)
 
