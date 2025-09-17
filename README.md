@@ -1,8 +1,8 @@
-# About me
+# Hi 👋 , I am Perseverance ! 
 
 I am a Web3 Security Researcher with over 10 years of experience in various software programming positions and technologies. I am hunting bugs in smart contracts and blockchain technologies on [Immunefi](https://immunefi.com/) and participating in Smart Contracts and Blockchain Audit Competitions since 2022.
 
-At Immunefi, I am an [All Star Senior Auditor](https://immunefi.com/allstars/) and Rank in Top 50 on All time Leaderboard. 
+At Immunefi, I am an [All Star Senior Auditor] (https://immunefi.com/allstars/) and Rank in Top 50 on All time Leaderboard. 
 
 [My Profile Ranking on Immunefi](https://immunefi.com/profile/perseverance/?scope=year)
 
@@ -31,7 +31,7 @@ Funds Protected: 237,143 USD
 
 ## 19 May 2025 - 17 Jun 2025
 
-[Rank 3 in 571 Participants in Cantina Circuit DAO Chialisp Smart Puzzles Audit contest](https://x.com/cantinaxyz/status/1947702967068725628)
+[Rank 3 :3rd_place_medal: in 571 Participants in Cantina Circuit DAO Chialisp Smart Puzzles Audit contest](https://x.com/cantinaxyz/status/1947702967068725628)
 
 ### Reward: 9,001
 
@@ -40,7 +40,7 @@ Funds Protected: 237,143 USD
 
 ## 09 April 2025 - 24 April 2025 
 
-[Rank 1 in 2 participants Immunefi Invite-Only Audit of CircuitDAO Chialisp Smart Puzzles](https://immunefi.com/audit-competition/iop-circuitdao/leaderboard/#top)
+[Rank 1 :1st_place_medal: in 2 participants Immunefi Invite-Only Audit of CircuitDAO Chialisp Smart Puzzles](https://immunefi.com/audit-competition/iop-circuitdao/leaderboard/#top)
 
 ### Reward: 8,000 USD
 
@@ -49,7 +49,7 @@ Funds Protected: 237,143 USD
 
 ## 07 March 2025 - 04 April 2025 
 
-[Rank 2 of 31 Security Researchers on the Leaderboard in Immunefi Movement Labs Attackathon](https://immunefi.com/audit-competition/movement-labs-attackathon/leaderboard/#top)
+[Rank 2 :2nd_place_medal: of 31 Security Researchers on the Leaderboard in Immunefi Movement Labs Attackathon](https://immunefi.com/audit-competition/movement-labs-attackathon/leaderboard/#top)
 
 ### Reward: 37,972 USD
 
@@ -57,7 +57,7 @@ Funds Protected: 237,143 USD
 
 ## 23 January 2025 - 01 February 2025
 
-[Rank 1 of 8 Security Researchers on the Leaderboard in Immunefi Butter Audit Competition](https://immunefi.com/audit-competition/audit-comp-lombard/leaderboard/#top)
+[Rank 1 :1st_place_medal: of 8 Security Researchers on the Leaderboard in Immunefi Butter Audit Competition](https://immunefi.com/audit-competition/audit-comp-lombard/leaderboard/#top)
 
 ### Reward: 27,900  USD
 
@@ -65,7 +65,7 @@ Funds Protected: 237,143 USD
 
 ## 18 December 2024 - 08 January 2025
 
-[Rank 1 of 14 Security Researchers on the Leaderboard in Immunefi Lombard Audit Competition](https://immunefi.com/audit-competition/audit-comp-lombard/leaderboard/#top)
+[Rank 1 :1st_place_medal: of 14 Security Researchers on the Leaderboard in Immunefi Lombard Audit Competition](https://immunefi.com/audit-competition/audit-comp-lombard/leaderboard/#top)
 
 ### Reward: 10,841  USD
 
@@ -74,7 +74,7 @@ Funds Protected: 237,143 USD
 
 ## 11 November 2024 - 22 November 2024
 
-[Rank 1 of 4 Security Researchers on the Leaderboard in Immunefi Anvil LOC Audit Competition](https://immunefi.com/audit-competition/audit-comp-anvil-letters-of-credit/leaderboard/#top)
+[Rank 1 :1st_place_medal: of 4 Security Researchers on the Leaderboard in Immunefi Anvil LOC Audit Competition](https://immunefi.com/audit-competition/audit-comp-anvil-letters-of-credit/leaderboard/#top)
 
 ### Reward: 19,861  USD
 
@@ -82,7 +82,7 @@ Funds Protected: 237,143 USD
 
 ## 16 October 2024 - 06 November 2024 
 
-[Rank 3 of 13 Security Researchers on the Leaderboard in Immunefi Anvil Audit Competition](https://immunefi.com/audit-competition/audit-comp-anvil/leaderboard/#top)
+[Rank 3 :3rd_place_medal: of 13 Security Researchers on the Leaderboard in Immunefi Anvil Audit Competition](https://immunefi.com/audit-competition/audit-comp-anvil/leaderboard/#top)
 
 ### Reward: 2,096  USD
 
