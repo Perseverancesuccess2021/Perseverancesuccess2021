@@ -40,6 +40,7 @@ Funds Protected: 237,143 USD
 | [Lombard Audit Competition](https://immunefi.com/audit-competition/audit-comp-lombard/leaderboard/#top) | Immunefi | 18 December 2024 - 08 January 2025 | 1st :1st_place_medal: | $ 10,841 | [Bug Reports](./reports/Immunefi_Lombard_Audit_Competition.md)  | 
 | [Anvil LOC Audit Competition](https://immunefi.com/audit-competition/audit-comp-anvil-letters-of-credit/leaderboard/#top) | Immunefi | 11 November 2024 - 22 November 2024 | 1st :1st_place_medal: | $ 19,861 | [Bug Reports](./reports/Immunefi_Anvil_LOC_Audit_Competition.md) | 
 | [Anvil Audit Competition](https://immunefi.com/audit-competition/audit-comp-anvil/leaderboard/#top) |  Immunefi | 16 October 2024 - 06 November 2024  | 3rd :3rd_place_medal: |  $ 2,096 | [Bug Reports](./reports/Immunefi_Anvil_Audit_Competition.md) | 
+| [Ionic Invite-Only Program](https://immunefi.com/audit-competition/ionic-iop/leaderboard/#top) | Immunefi | 12 June 2024 - 19 June 2024 | 1st :1st_place_medal: | $ 4,525 | [Bug Reports](https://immunefi.com/audit-competition/ionic-iop/leaderboard/#top) |
 | [Alchemix Audit Competition](https://immunefi.com/audit-competition/alchemix-boost/leaderboard/#top) | Immunefi | 30 April 2024 - 21 May 2024 |  13th | $ 2,321 |  [Bug Reports](./reports/Immunefi_Alchemix_Audit_Competition.md) | 
 | [Zerolend Audit Competition](https://immunefi.com/audit-competition/zerolend-boost/leaderboard/#top) | Immunefi | 29 February 2024 -  14 March 2024 | 5th | $ 15,878 | [Bug Reports](./reports/Immunefi_Zerolend_Audit_Competition.md) | 
 
