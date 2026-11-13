@@ -8,11 +8,13 @@ At Immunefi, I am an [All Star Senior Auditor](https://immunefi.com/allstars/) a
 
 # Bug Bounty 
 
-Paid Reports on Immunefi: 
+13 Paid Reports on Immunefi: 
 
 4 Critical 
 
-1 Medium 
+2 High
+
+5 Medium 
 
 2 Low 
 
